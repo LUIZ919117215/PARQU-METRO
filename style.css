@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: azure;
+}
+
+button {
+    height: 41px;
+    width: 42px;
+    background-color: blueviolet;
+}
