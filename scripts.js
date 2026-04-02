@@ -16,4 +16,8 @@ class Pagamento {
     set mudarValor(novoValor){
         this.#valor = novoValor
     }
+
+    #criarTroco(valor, preço){
+        valor += preço
+    }
 }
