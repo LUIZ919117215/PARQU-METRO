@@ -1,12 +1,12 @@
 class Pagamento {
     #valor
-    #tempo
+    #listaDeTempos
     #listaDePagamentos
 
     constructor(valor) {
         this.#valor = valor
-        this.#tempo = [30, 60, 120]
         this.#listaDePagamentos = [1.00, 1.75, 3.00]
+        this.#listaDeTempos = [30, 60, 120]
     }
 
     get verValor(){
@@ -18,6 +18,6 @@ class Pagamento {
     }
 
     #criarTroco(valor, preço){
-        valor += preço
+        return valor += preço
     }
 }
