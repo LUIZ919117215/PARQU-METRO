@@ -29,4 +29,9 @@ class Pagamento {
             }
         }
     }
+
+    #definirDuracao(nuPagamento){
+        let duração
+        return duração = nuPagamento!==undefined ? this.#listaDeTempos[nuPagamento] : "valor insuficiente, Você precisa colocar mais dinheiro para comprar uma vaga!" 
+    }
 }
