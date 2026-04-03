@@ -20,4 +20,13 @@ class Pagamento {
     #criarTroco(valor, preço){
         return valor += preço
     }
+
+    #escolherPagamento(valor){
+        let pagDoUsuario
+        for ( let i = this.#listaDePagamentos.length; i >= 0; i-- ) {
+            if (valor >= this.#listaDePagamentos[i]) {
+                return pagDoUsuario = i
+            }
+        }
+    }
 }
