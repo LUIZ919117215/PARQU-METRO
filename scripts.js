@@ -48,3 +48,16 @@ class Pagamento {
     }
 
 }
+
+class Tela extends Pagamento {
+    #Entrada
+    #Saida
+    #objPagamento
+    constructor(valor, idEntrada, idSaida) {
+        super(valor)
+
+        this.#objPagamento = this.gerarPagamento()
+        this.#Entrada = idEntrada 
+        this.#Saida = idSaida
+    }
+}
