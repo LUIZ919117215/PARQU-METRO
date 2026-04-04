@@ -30,6 +30,8 @@ main {
 /* estilizações da focadas na tabela */
 main section.middle {
     width: 623px;
+    display: flex;
+    flex-direction: column;
 }
 main section.middle > table {
     height: 250px;
@@ -40,4 +42,25 @@ main section.middle > table {
 }
 main section.middle > table th, td {
     border: 3px solid black;
+}
+
+/* estilizações focadas no input e no botão */
+main section.middle > input {
+    height: 100px;
+    margin-bottom: 6px;
+    padding: 0px 14px;
+    border-radius: 15px 15px 0px 0px;
+    font-size: 70px;
+}
+main section.middle > button {
+    height: 100px;
+    margin-bottom: 10px;
+    background-color: #bf0909;
+    border-radius: 0px 0px 15px 15px;
+    font-size: 60px;
+    letter-spacing: 15px;
+}
+main section.middle > button:active {
+    background-color: blue;
+    color: blue;
 }
