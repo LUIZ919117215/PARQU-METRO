@@ -17,6 +17,18 @@ class Pagamento {
         this.#valor = novoValor
     }
 
+    gerarPagamento (){
+        let numArrValor = this.#escolherPagamento(this.#valor)
+
+        let OPagamento = {
+            pago:this.#valor,
+            tempo:this.#definirDuracao(numArrValor),
+            troco:this.#criarTroco(this.#valor, this.#listaDePagamentos[numArrValor])
+        }
+
+        return OPagamento
+    }
+
     #criarTroco(valor, preço){
         return valor += preço
     }
