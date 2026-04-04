@@ -1,20 +1,18 @@
+/* estilizações principais */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 html,body {
     height: 100%;
 }
-
 body {
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #272019;
 }
-
 main {
     height: 880px;
     width: 730px;
@@ -29,18 +27,17 @@ main {
     text-align: center;
 }
 
-main section.card {
+/* estilizações da focadas na tabela */
+main section.middle {
     width: 623px;
 }
-
-main section.card > table {
+main section.middle > table {
     height: 250px;
     width: 100%;
     margin: 50px 0;
     border-collapse: collapse;
     border: 3px solid black;
 }
-
-main section.card > table th, td {
+main section.middle > table th, td {
     border: 3px solid black;
 }
