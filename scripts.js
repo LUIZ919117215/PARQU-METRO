@@ -14,7 +14,7 @@ class Pagamento {
     }
 
     set mudarValor(novoValor){
-        this.#valor = novoValor
+        return this.#valor = novoValor
     }
 
     gerarPagamento (){
@@ -30,7 +30,7 @@ class Pagamento {
     }
 
     #criarTroco(valor, preço){
-        return valor += preço
+        return valor -= preço
     }
 
     #escolherPagamento(valor){
