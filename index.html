@@ -8,7 +8,42 @@
     <script src="scripts.js"></script>
 </head>
 <body>
-    <input type="number" id="pagarPedajo">
-    <button onclick= pagar()>Pagar</button>
+    <main>
+        <header>
+            <h1>Olá, bem-vindo!!!</h1>
+            <p>Esse é o estacionamento do shopping, gostaria de alugar uma vaga? temos os melhores preços para você, Cheque na tabela logo abaixo!</p>
+        </header>
+        <section class="middle">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Valo</th>
+                        <th>Tempo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>R$ 1,00</td>
+                        <td>30 minutos</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 1,75</td>
+                        <td>60 minutos</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 3,00</td>
+                        <td>120 minutos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="middle">
+            <input type="number" id="valorDoUsuario">
+            <button onclick= exibirResultado()>Pagar</button>
+        </section>
+        <footer>
+            <p id="mensagemParaUsuario"></p>
+        </footer>
+    </main>
 </body>
 </html>

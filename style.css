@@ -1,15 +1,73 @@
+/* estilizações principais */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
+html,body {
+    height: 100%;
+}
 body {
-    background-color: azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #272019;
+}
+main {
+    height: 880px;
+    width: 730px;
+    margin-top: -70px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ede3e3;
+    border-radius: 30px;
+    font-size: 40px;
+    text-align: center;
 }
 
-button {
-    height: 41px;
-    width: 42px;
-    background-color: blueviolet;
+/* estilizações da focadas na tabela */
+main section.middle {
+    width: 623px;
+    display: flex;
+    flex-direction: column;
+}
+main section.middle > table {
+    height: 250px;
+    width: 100%;
+    margin: 50px 0;
+    border-collapse: collapse;
+    border: 3px solid black;
+}
+main section.middle > table th, td {
+    border: 3px solid black;
+}
+
+/* estilizações focadas no input e no botão */
+main section.middle > input {
+    height: 100px;
+    margin-bottom: 6px;
+    padding: 0px 14px;
+    border-radius: 15px 15px 0px 0px;
+    font-size: 70px;
+}
+main section.middle > button {
+    height: 100px;
+    margin-bottom: 10px;
+    background-color: #bf0909;
+    border-radius: 0px 0px 15px 15px;
+    font-size: 60px;
+    letter-spacing: 15px;
+}
+main section.middle > button:active {
+    background-color: blue;
+    color: blue;
+}
+
+/* estilizações focadas no paragrafo mensagemParaUsuario */
+footer {
+    position: absolute;
+    bottom: 200px;
+    color: #fff;
 }
