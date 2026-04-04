@@ -28,3 +28,19 @@ main {
     font-size: 40px;
     text-align: center;
 }
+
+main section.card {
+    width: 623px;
+}
+
+main section.card > table {
+    height: 250px;
+    width: 100%;
+    margin: 50px 0;
+    border-collapse: collapse;
+    border: 3px solid black;
+}
+
+main section.card > table th, td {
+    border: 3px solid black;
+}
