@@ -60,4 +60,8 @@ class Tela extends Pagamento {
         this.#Entrada = idEntrada 
         this.#Saida = idSaida
     }
+
+    exibirResultado(){
+        console.log(this.#objPagamento)
+    }
 }
