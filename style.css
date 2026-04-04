@@ -14,3 +14,17 @@ body {
     justify-content: center;
     background-color: #272019;
 }
+
+main {
+    height: 880px;
+    width: 730px;
+    margin-top: -70px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ede3e3;
+    border-radius: 30px;
+    font-size: 40px;
+    text-align: center;
+}
