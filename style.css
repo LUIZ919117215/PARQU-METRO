@@ -4,12 +4,13 @@
     box-sizing: border-box;
 }
 
-body {
-    background-color: azure;
+html,body {
+    height: 100%;
 }
 
-button {
-    height: 41px;
-    width: 42px;
-    background-color: blueviolet;
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #272019;
 }
