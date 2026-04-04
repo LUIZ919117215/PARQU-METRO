@@ -64,3 +64,10 @@ main section.middle > button:active {
     background-color: blue;
     color: blue;
 }
+
+/* estilizações focadas no paragrafo mensagemParaUsuario */
+footer {
+    position: absolute;
+    bottom: 200px;
+    color: #fff;
+}
