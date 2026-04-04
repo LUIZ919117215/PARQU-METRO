@@ -29,10 +29,6 @@ class Pagamento {
         return OPagamento
     }
 
-    #criarTroco(valor, preço){
-        return valor -= preço
-    }
-
     #escolherPagamento(valor){
         let pagDoUsuario
         for ( let i = this.#listaDePagamentos.length; i >= 0; i-- ) {
@@ -46,4 +42,9 @@ class Pagamento {
         let duração
         return duração = nuPagamento!==undefined ? this.#listaDeTempos[nuPagamento] : "valor insuficiente, Você precisa colocar mais dinheiro para comprar uma vaga!" 
     }
+    
+    #criarTroco(valor, preço){
+        return valor -= preço
+    }
+
 }
