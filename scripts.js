@@ -65,3 +65,6 @@ class Tela extends Pagamento {
         console.log(this.#objPagamento)
     }
 }
+
+const interfaceDoUsuario = new Tela(1.20, "valorDoUsuario", "mensagemParaUsuario")
+interfaceDoUsuario.exibirResultado()
