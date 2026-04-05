@@ -49,14 +49,14 @@ class Pagamento {
 
 }
 
-class Tela extends Pagamento {
+class Tela {
     #Entrada
     #Saida
     #objPagamento
-    constructor(valor, idEntrada, idSaida) {
-        super(valor)
+    constructor(idEntrada, idSaida) {
 
-        this.#objPagamento = this.gerarPagamento()
+        this.novoPagamento = new Pagamento(1.21)
+        this.#objPagamento = this.novoPagamento.gerarPagamento()
         this.#Entrada = idEntrada 
         this.#Saida = idSaida
     }
@@ -66,5 +66,5 @@ class Tela extends Pagamento {
     }
 }
 
-const interfaceDoUsuario = new Tela(1.20, "valorDoUsuario", "mensagemParaUsuario")
+const interfaceDoUsuario = new Tela("valorDoUsuario", "mensagemParaUsuario")
 interfaceDoUsuario.exibirResultado()
