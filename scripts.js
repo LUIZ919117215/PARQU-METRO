@@ -9,14 +9,6 @@ class Pagamento {
         this.#listaDeTempos = [30, 60, 120]
     }
 
-    get verValor(){
-        return this.#valor
-    }
-
-    set mudarValor(novoValor){
-        return this.#valor = novoValor
-    }
-
     gerarPagamento (){
         let numArrValor = this.#escolherPagamento(this.#valor)
 
