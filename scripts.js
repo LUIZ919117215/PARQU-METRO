@@ -63,6 +63,7 @@ class Tela {
 
     exibirResultado(){
         const objPagamento = new Pagamento(this.#coletarValor(this.#Entrada))
+        this.#atualizarValor(this.#Entrada)
         this.#colocarValorNoParagrafo(objPagamento.gerarPagamento())
     }
 
@@ -76,6 +77,10 @@ class Tela {
         if (oValor.tempo===false) return p.innerText = "Você precisa colocar alguma valor para alugar uma vaga."
         if (oValor.troco===0) return p.innerText =`Você pagou ${oValor.pago.toFixed(2).replace('.', ',')} reais, você terá ${oValor.tempo} min disponivel no estacionamento.`
         if (oValor.troco!==0) return  p.innerText =`Você pagou ${oValor.pago.toFixed(2).replace('.', ',')} reais, você terá ${oValor.tempo} min disponivel no estacionamento, e seu troco é ${oValor.troco.toFixed(2).replace('.', ',')}.`
+    }
+
+    #atualizarValor(input){
+        return input = document.getElementById(input).value = ""
     }
 }
 
