@@ -62,7 +62,12 @@ class Tela {
     }
 
     exibirResultado(){
-        console.log(this.#objPagamento)
+        const objPagamento = new Pagamento(this.#coletarValor(this.#Entrada))
+        console.log(objPagamento.gerarPagamento())
+    }
+
+    #coletarValor(idValor){
+        return idValor = Number.parseFloat(document.getElementById(idValor).value)
     }
 }
 
