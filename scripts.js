@@ -52,11 +52,8 @@ class Pagamento {
 class Tela {
     #Entrada
     #Saida
-    #objPagamento
-    constructor(idEntrada, idSaida) {
 
-        this.novoPagamento = new Pagamento(1.21)
-        this.#objPagamento = this.novoPagamento.gerarPagamento()
+    constructor(idEntrada, idSaida) {
         this.#Entrada = idEntrada 
         this.#Saida = idSaida
     }
@@ -70,6 +67,10 @@ class Tela {
     #coletarValor(idValor){
         return idValor = Number.parseFloat(document.getElementById(idValor).value)
     }
+
+    #atualizarValor(input){
+        return input = document.getElementById(input).value = ""
+    }
     
     #colocarValorNoParagrafo(oValor){
         let p = document.getElementById(this.#Saida)
@@ -79,10 +80,6 @@ class Tela {
         if (oValor.troco!==0) return  p.innerText =`Você pagou ${oValor.pago.toFixed(2).replace('.', ',')} reais, você terá ${oValor.tempo} min disponivel no estacionamento, e seu troco é ${oValor.troco.toFixed(2).replace('.', ',')}.`
     }
 
-    #atualizarValor(input){
-        return input = document.getElementById(input).value = ""
-    }
 }
 
 const interfaceDoUsuario = new Tela("valorDoUsuario", "mensagemParaUsuario")
-interfaceDoUsuario.exibirResultado()
