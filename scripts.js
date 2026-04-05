@@ -63,11 +63,19 @@ class Tela {
 
     exibirResultado(){
         const objPagamento = new Pagamento(this.#coletarValor(this.#Entrada))
-        console.log(objPagamento.gerarPagamento())
+        this.#colocarValorNoParagrafo(objPagamento.gerarPagamento())
     }
 
     #coletarValor(idValor){
         return idValor = Number.parseFloat(document.getElementById(idValor).value)
+    }
+    
+    #colocarValorNoParagrafo(oValor){
+        let p = document.getElementById(this.#Saida)
+        if(oValor.pago<1) return p.innerText = "Valor insuficiênte, aceitamos apenas valores acima de 1 real."
+        if (oValor.tempo===false) return p.innerText = "Você precisa colocar alguma valor para alugar uma vaga."
+        if (oValor.troco===0) return p.innerText =`Você pagou ${oValor.pago.toFixed(2).replace('.', ',')} reais, você terá ${oValor.tempo} min disponivel no estacionamento.`
+        if (oValor.troco!==0) return  p.innerText =`Você pagou ${oValor.pago.toFixed(2).replace('.', ',')} reais, você terá ${oValor.tempo} min disponivel no estacionamento, e seu troco é ${oValor.troco.toFixed(2).replace('.', ',')}.`
     }
 }
 
